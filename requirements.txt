@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+sqlite3
+openpyxl
+powerbi
