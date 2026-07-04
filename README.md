@@ -216,7 +216,7 @@ sql/business_queries.sql
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Abhilasha-git/Retail-Business-Analytics.git
 ```
 
 ### 2. Install dependencies
